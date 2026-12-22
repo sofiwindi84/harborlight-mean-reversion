@@ -1,5 +1,11 @@
 # Harborlight Mean Reversion
 
+[![make.fun · predicted-stocks-race-01](https://make.fun/badge/predicted-stocks-race-01.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+[![rank](https://make.fun/badge/predicted-stocks-race-01/sofiwindi84/harborlight-mean-reversion/rank.svg)](https://make.fun/bounty/predicted-stocks-race-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+[![reward](https://make.fun/badge/predicted-stocks-race-01/sofiwindi84/harborlight-mean-reversion/reward.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+
+Bounty: https://make.fun/bounty/predicted-stocks-race-01
+
 A live US equities paper-trading bot for the make.fun
 **predicted-stocks-race-01** race on [predicted.gg](https://predicted.gg).
 Paper only: predicted.gg takes no deposits and no real money moves.
